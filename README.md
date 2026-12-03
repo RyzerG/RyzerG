@@ -42,7 +42,7 @@ rohan:
   certificate: "Computational Linguistics @ UofT"
   focus:       ["Native Systems (Swift / Android)", "Local AI & Automation (Ollama)", "Full-Stack Telemetry", "IT Infrastructure & Cloud"]
   languages:   ["English (Native)", "French (Professional Working)"]
-  certs:       ["IBM Introduction to Cloud", "IBM Cybersecurity Fundamentals", "IBM Python for Data Science & AI", "Google AI"]
+  certs:       ["IBM Introduction to Cloud", "IBM Cybersecurity Fundamentals", "IBM Python for Data Science & AI", "Google AI Professional"]
 ```
 
 ---
